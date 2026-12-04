@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/dracula-header.png" width="1040" alt="࣪ ִֶָ☾. Bianca Pereira .☽࣪ ִֶָ — Full-Stack Software Developer. There's more than one way to contribute." />
+  <img src="./assets/header.gif" width="1040" alt="࣪ ִֶָ☾. Bianca Pereira .☽࣪ ִֶָ — Full-Stack Software Developer. There's more than one way to contribute." />
 </p>
 
 <p align="center">
